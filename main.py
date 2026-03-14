@@ -26,7 +26,7 @@ _email_request_lock = None
 @dataclass 
 class Config:
     """Класс для управления настройками скрипта"""
-    sadcaptcha_api_key: str = "23b91c44c9735cb336aaf2ff46335d48"
+    sadcaptcha_api_key: str = "b26a6d046feefa5df140d40a1b3edf0b"
 
     # Пути к файлам
     accounts_filename: str = "acc.txt"
